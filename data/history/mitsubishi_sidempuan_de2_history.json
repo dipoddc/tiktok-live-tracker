@@ -1,7 +1,7 @@
 {
   "username": "mitsubishi_sidempuan_de2",
   "retention_days": 90,
-  "updated_at": "2026-12-04T02:22:24.861Z",
+  "updated_at": "2026-12-05T03:15:28.713Z",
   "sessions": [
     {
       "id": "mitsubishi_sidempuan_de2_20261026_000836",
@@ -6776,6 +6776,177 @@
       ],
       "session_report": "Session_mitsubishi_sidempuan_de2_20261204_080731.xlsx",
       "release_tag": "live-mitsubishi_sidempuan_de2-20261204-080731"
+    },
+    {
+      "id": "mitsubishi_sidempuan_de2_20261205_100517",
+      "username": "mitsubishi_sidempuan_de2",
+      "room_id": "7715641612131748660",
+      "title": "Tanya produck mitsubishi donk",
+      "live_started_at": "2026-12-05T02:30:25.000Z",
+      "tracking_started_at": "2026-12-05T03:05:27.409Z",
+      "ended_at": "2026-12-05T03:15:28.711Z",
+      "duration_sec": 2704,
+      "tracked_duration_sec": 601,
+      "end_reason": "stream_end",
+      "peak_viewers": 3,
+      "peak_viewers_at": "2026-12-05T03:10:04.504Z",
+      "avg_viewers": 2,
+      "total_likes": 233,
+      "total_comments": 7,
+      "unique_commenters": 7,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-05T03:05:27.409Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:06:27.416Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T03:07:27.418Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:08:27.428Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:09:27.439Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T03:10:27.444Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-05T03:11:27.446Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:12:27.447Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-05T03:13:27.448Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:14:27.449Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:15:27.454Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T03:15:28.711Z",
+          "v": 0
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "yyyareeeeeee",
+          "nickname": "@rafzz_GTB😶‍🌫️",
+          "count": 1
+        },
+        {
+          "user": "fajar_bre",
+          "nickname": "fajar_bre",
+          "count": 1
+        },
+        {
+          "user": "zero_zero_seven_02",
+          "nickname": "♤Jimmy Cogan☆",
+          "count": 1
+        },
+        {
+          "user": "satriaeinstein",
+          "nickname": "Satria Einstein",
+          "count": 1
+        },
+        {
+          "user": "asriel.nasution",
+          "nickname": "Asriel nasution",
+          "count": 1
+        },
+        {
+          "user": "simatahari.jaya",
+          "nickname": "Cv.Simatahari Jaya",
+          "count": 1
+        },
+        {
+          "user": "yusuf.all404",
+          "nickname": "yusuf All",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "padang",
+          "count": 1
+        },
+        {
+          "word": "lama",
+          "count": 1
+        },
+        {
+          "word": "tak",
+          "count": 1
+        },
+        {
+          "word": "muncul",
+          "count": 1
+        },
+        {
+          "word": "sekali",
+          "count": 1
+        },
+        {
+          "word": "markaco",
+          "count": 1
+        },
+        {
+          "word": "hhee",
+          "count": 1
+        },
+        {
+          "word": "pat",
+          "count": 1
+        },
+        {
+          "word": "sorum",
+          "count": 1
+        },
+        {
+          "word": "pajerok",
+          "count": 1
+        },
+        {
+          "word": "dum",
+          "count": 1
+        },
+        {
+          "word": "truk",
+          "count": 1
+        },
+        {
+          "word": "minimal",
+          "count": 1
+        },
+        {
+          "word": "ayuk",
+          "count": 1
+        },
+        {
+          "word": "apo",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mitsubishi_sidempuan_de2_20261205_100517.xlsx",
+      "release_tag": "live-mitsubishi_sidempuan_de2-20261205-100517"
     }
   ]
 }
