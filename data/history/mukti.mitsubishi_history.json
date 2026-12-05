@@ -1,7 +1,7 @@
 {
   "username": "mukti.mitsubishi",
   "retention_days": 90,
-  "updated_at": "2026-11-19T02:41:08.140Z",
+  "updated_at": "2026-12-05T12:02:15.779Z",
   "sessions": [
     {
       "id": "mukti.mitsubishi_20261025_094355",
@@ -2184,6 +2184,84 @@
       "top_keywords": [],
       "session_report": "Session_mukti.mitsubishi_20261119_092501.xlsx",
       "release_tag": "live-mukti.mitsubishi-20261119-092501"
+    },
+    {
+      "id": "mukti.mitsubishi_20261205_185047",
+      "username": "mukti.mitsubishi",
+      "room_id": "7715783212659657478",
+      "title": "Promo  Nop ambyarr..",
+      "live_started_at": "2026-12-05T11:40:22.000Z",
+      "tracking_started_at": "2026-12-05T11:50:57.379Z",
+      "ended_at": "2026-12-05T12:02:15.778Z",
+      "duration_sec": 1314,
+      "tracked_duration_sec": 678,
+      "end_reason": "stream_end",
+      "peak_viewers": 2,
+      "peak_viewers_at": "2026-12-05T11:58:06.596Z",
+      "avg_viewers": 1,
+      "total_likes": 2583,
+      "total_comments": 0,
+      "unique_commenters": 0,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-05T11:50:57.380Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T11:51:57.395Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T11:52:57.400Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T11:53:57.402Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T11:54:57.403Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T11:55:57.414Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T11:56:57.415Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T11:57:57.417Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-05T11:58:57.420Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-05T11:59:57.421Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T12:00:57.423Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T12:01:57.424Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-05T12:02:15.778Z",
+          "v": 0
+        }
+      ],
+      "top_commenters": [],
+      "top_keywords": [],
+      "session_report": "Session_mukti.mitsubishi_20261205_185047.xlsx",
+      "release_tag": "live-mukti.mitsubishi-20261205-185047"
     }
   ]
 }
