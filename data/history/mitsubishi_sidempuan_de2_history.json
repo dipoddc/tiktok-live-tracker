@@ -1,7 +1,7 @@
 {
   "username": "mitsubishi_sidempuan_de2",
   "retention_days": 90,
-  "updated_at": "2026-12-05T03:15:28.713Z",
+  "updated_at": "2026-12-08T05:24:26.351Z",
   "sessions": [
     {
       "id": "mitsubishi_sidempuan_de2_20261026_000836",
@@ -6947,6 +6947,216 @@
       ],
       "session_report": "Session_mitsubishi_sidempuan_de2_20261205_100517.xlsx",
       "release_tag": "live-mitsubishi_sidempuan_de2-20261205-100517"
+    },
+    {
+      "id": "mitsubishi_sidempuan_de2_20261208_121206",
+      "username": "mitsubishi_sidempuan_de2",
+      "room_id": "7716794587721452294",
+      "title": "Tanya produck mitsubishi donk",
+      "live_started_at": "2026-12-08T05:04:35.000Z",
+      "tracking_started_at": "2026-12-08T05:12:20.176Z",
+      "ended_at": "2026-12-08T05:24:26.349Z",
+      "duration_sec": 1191,
+      "tracked_duration_sec": 726,
+      "end_reason": "stream_end",
+      "peak_viewers": 9,
+      "peak_viewers_at": "2026-12-08T05:12:20.525Z",
+      "avg_viewers": 2,
+      "total_likes": 65,
+      "total_comments": 11,
+      "unique_commenters": 6,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-08T05:12:20.176Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-08T05:13:20.182Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-08T05:14:20.186Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-08T05:15:20.187Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:16:20.187Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:17:20.188Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:18:20.190Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:19:20.199Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:20:20.210Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:21:20.212Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-08T05:22:20.221Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:23:20.222Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-08T05:24:20.231Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-08T05:24:26.349Z",
+          "v": 1
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "_cha991",
+          "nickname": "pewira elsa",
+          "count": 6
+        },
+        {
+          "user": "alip5497",
+          "nickname": "@alip 5497",
+          "count": 1
+        },
+        {
+          "user": "mahyuddin2329",
+          "nickname": "Mahyuddin Tan",
+          "count": 1
+        },
+        {
+          "user": "new.ariz",
+          "nickname": "new ARIZ",
+          "count": 1
+        },
+        {
+          "user": "user818677048",
+          "nickname": "tik toker",
+          "count": 1
+        },
+        {
+          "user": "jehnayra",
+          "nickname": "jehnayra",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "bngkus",
+          "count": 1
+        },
+        {
+          "word": "donkkk",
+          "count": 1
+        },
+        {
+          "word": "lauk",
+          "count": 1
+        },
+        {
+          "word": "kata",
+          "count": 1
+        },
+        {
+          "word": "melva",
+          "count": 1
+        },
+        {
+          "word": "kat",
+          "count": 1
+        },
+        {
+          "word": "nyaa",
+          "count": 1
+        },
+        {
+          "word": "melatiii",
+          "count": 1
+        },
+        {
+          "word": "roy",
+          "count": 1
+        },
+        {
+          "word": "aman",
+          "count": 1
+        },
+        {
+          "word": "kaliannn",
+          "count": 1
+        },
+        {
+          "word": "bgkus",
+          "count": 1
+        },
+        {
+          "word": "napaa",
+          "count": 1
+        },
+        {
+          "word": "dede",
+          "count": 1
+        },
+        {
+          "word": "triton",
+          "count": 1
+        },
+        {
+          "word": "dek",
+          "count": 1
+        },
+        {
+          "word": "enak",
+          "count": 1
+        },
+        {
+          "word": "makan",
+          "count": 1
+        },
+        {
+          "word": "siang",
+          "count": 1
+        },
+        {
+          "word": "dah",
+          "count": 1
+        },
+        {
+          "word": "cantik",
+          "count": 1
+        },
+        {
+          "word": "kmna",
+          "count": 1
+        },
+        {
+          "word": "bibir",
+          "count": 1
+        },
+        {
+          "word": "gemes",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mitsubishi_sidempuan_de2_20261208_121206.xlsx",
+      "release_tag": "live-mitsubishi_sidempuan_de2-20261208-121206"
     }
   ]
 }
