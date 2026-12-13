@@ -1,7 +1,7 @@
 {
   "username": "rakanmitsubishiaceh",
   "retention_days": 90,
-  "updated_at": "2026-12-12T04:25:08.471Z",
+  "updated_at": "2026-12-13T08:22:37.370Z",
   "sessions": [
     {
       "id": "rakanmitsubishiaceh_20261024_162537",
@@ -7752,6 +7752,258 @@
       ],
       "session_report": "Session_rakanmitsubishiaceh_20261212_110236.xlsx",
       "release_tag": "live-rakanmitsubishiaceh-20261212-110236"
+    },
+    {
+      "id": "rakanmitsubishiaceh_20261213_150752",
+      "username": "rakanmitsubishiaceh",
+      "room_id": "7718684531275893556",
+      "title": "Promo Mitsubishi Aceh",
+      "live_started_at": "2026-12-13T07:19:17.000Z",
+      "tracking_started_at": "2026-12-13T08:08:03.386Z",
+      "ended_at": "2026-12-13T08:22:37.368Z",
+      "duration_sec": 3800,
+      "tracked_duration_sec": 874,
+      "end_reason": "stream_end",
+      "peak_viewers": 19,
+      "peak_viewers_at": "2026-12-13T08:13:44.847Z",
+      "avg_viewers": 10,
+      "total_likes": 69,
+      "total_comments": 28,
+      "unique_commenters": 8,
+      "follows": 1,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-13T08:08:03.386Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-13T08:09:03.396Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-13T08:10:03.398Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-13T08:11:03.397Z",
+          "v": 11
+        },
+        {
+          "t": "2026-12-13T08:12:03.399Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-13T08:13:03.400Z",
+          "v": 15
+        },
+        {
+          "t": "2026-12-13T08:14:03.400Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-13T08:15:03.401Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-13T08:16:03.404Z",
+          "v": 12
+        },
+        {
+          "t": "2026-12-13T08:17:03.407Z",
+          "v": 12
+        },
+        {
+          "t": "2026-12-13T08:18:03.408Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-13T08:19:03.409Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-13T08:20:03.410Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-13T08:21:03.411Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-13T08:22:03.412Z",
+          "v": 11
+        },
+        {
+          "t": "2026-12-13T08:22:37.368Z",
+          "v": 10
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "aneukranto14578",
+          "nickname": "QQQQQQ",
+          "count": 12
+        },
+        {
+          "user": "hendrikhero",
+          "nickname": "Hendrik_seaman82",
+          "count": 7
+        },
+        {
+          "user": "irmaejyir",
+          "nickname": "Irmae",
+          "count": 3
+        },
+        {
+          "user": "hendri.yani273",
+          "nickname": "Etabion😂😂",
+          "count": 2
+        },
+        {
+          "user": "taaal007",
+          "nickname": "Mil",
+          "count": 1
+        },
+        {
+          "user": "suriyani1880",
+          "nickname": "Bdn. Suriyani, STr, Keb",
+          "count": 1
+        },
+        {
+          "user": "anisah.yakop",
+          "nickname": "Anisah Yakop",
+          "count": 1
+        },
+        {
+          "user": "milvians_",
+          "nickname": "Milvians",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "aceh",
+          "count": 4
+        },
+        {
+          "word": "harganya",
+          "count": 3
+        },
+        {
+          "word": "pdum",
+          "count": 2
+        },
+        {
+          "word": "angsuran",
+          "count": 2
+        },
+        {
+          "word": "xforce",
+          "count": 2
+        },
+        {
+          "word": "padum",
+          "count": 2
+        },
+        {
+          "word": "pajero",
+          "count": 2
+        },
+        {
+          "word": "sport",
+          "count": 2
+        },
+        {
+          "word": "kontan",
+          "count": 2
+        },
+        {
+          "word": "lon",
+          "count": 2
+        },
+        {
+          "word": "adun",
+          "count": 2
+        },
+        {
+          "word": "siap",
+          "count": 2
+        },
+        {
+          "word": "nomor",
+          "count": 2
+        },
+        {
+          "word": "banda",
+          "count": 2
+        },
+        {
+          "word": "abang",
+          "count": 2
+        },
+        {
+          "word": "nyampe",
+          "count": 2
+        },
+        {
+          "word": "nanti",
+          "count": 2
+        },
+        {
+          "word": "tripton",
+          "count": 1
+        },
+        {
+          "word": "pat",
+          "count": 1
+        },
+        {
+          "word": "posisi",
+          "count": 1
+        },
+        {
+          "word": "ice",
+          "count": 1
+        },
+        {
+          "word": "ultimate",
+          "count": 1
+        },
+        {
+          "word": "cash",
+          "count": 1
+        },
+        {
+          "word": "xpander",
+          "count": 1
+        },
+        {
+          "word": "bera",
+          "count": 1
+        },
+        {
+          "word": "info",
+          "count": 1
+        },
+        {
+          "word": "cicilan",
+          "count": 1
+        },
+        {
+          "word": "tahun",
+          "count": 1
+        },
+        {
+          "word": "mobil",
+          "count": 1
+        },
+        {
+          "word": "fortune",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_rakanmitsubishiaceh_20261213_150752.xlsx",
+      "release_tag": "live-rakanmitsubishiaceh-20261213-150752"
     }
   ]
 }
