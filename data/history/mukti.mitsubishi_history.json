@@ -1,7 +1,7 @@
 {
   "username": "mukti.mitsubishi",
   "retention_days": 90,
-  "updated_at": "2026-12-05T12:02:15.779Z",
+  "updated_at": "2026-12-14T11:06:33.837Z",
   "sessions": [
     {
       "id": "mukti.mitsubishi_20261025_094355",
@@ -2262,6 +2262,97 @@
       "top_keywords": [],
       "session_report": "Session_mukti.mitsubishi_20261205_185047.xlsx",
       "release_tag": "live-mukti.mitsubishi-20261205-185047"
+    },
+    {
+      "id": "mukti.mitsubishi_20261214_180437",
+      "username": "mukti.mitsubishi",
+      "room_id": "7719105503176444693",
+      "title": "Promo akhir tahun ambyarr..",
+      "live_started_at": "2026-12-14T10:32:47.000Z",
+      "tracking_started_at": "2026-12-14T11:05:01.138Z",
+      "ended_at": "2026-12-14T11:06:33.835Z",
+      "duration_sec": 2027,
+      "tracked_duration_sec": 93,
+      "end_reason": "stream_end",
+      "peak_viewers": 0,
+      "peak_viewers_at": null,
+      "avg_viewers": 0,
+      "total_likes": 3383,
+      "total_comments": 6,
+      "unique_commenters": 3,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-14T11:05:01.138Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-14T11:06:01.158Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-14T11:06:33.835Z",
+          "v": 0
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "dedi.purnama.dedi",
+          "nickname": "putra 123",
+          "count": 3
+        },
+        {
+          "user": "muslim6368",
+          "nickname": "Muslim",
+          "count": 2
+        },
+        {
+          "user": "azzahra.azzahra62",
+          "nickname": "Badhemo91",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "brp",
+          "count": 1
+        },
+        {
+          "word": "otr",
+          "count": 1
+        },
+        {
+          "word": "wih",
+          "count": 1
+        },
+        {
+          "word": "mahal",
+          "count": 1
+        },
+        {
+          "word": "xvander",
+          "count": 1
+        },
+        {
+          "word": "harga",
+          "count": 1
+        },
+        {
+          "word": "depan",
+          "count": 1
+        },
+        {
+          "word": "tahun",
+          "count": 1
+        },
+        {
+          "word": "lokasi",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mukti.mitsubishi_20261214_180437.xlsx",
+      "release_tag": "live-mukti.mitsubishi-20261214-180437"
     }
   ]
 }
