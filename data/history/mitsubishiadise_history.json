@@ -1,7 +1,7 @@
 {
   "username": "mitsubishiadise",
   "retention_days": 90,
-  "updated_at": "2026-11-25T10:41:20.406Z",
+  "updated_at": "2026-12-16T04:12:39.969Z",
   "sessions": [
     {
       "id": "mitsubishiadise_20261026_143433",
@@ -5232,6 +5232,257 @@
       ],
       "session_report": "Session_mitsubishiadise_20261125_164419.xlsx",
       "release_tag": "live-mitsubishiadise-20261125-164419"
+    },
+    {
+      "id": "mitsubishiadise_20261216_105711",
+      "username": "mitsubishiadise",
+      "room_id": "7719734393090165505",
+      "title": "",
+      "live_started_at": null,
+      "tracking_started_at": "2026-12-16T03:57:22.610Z",
+      "ended_at": "2026-12-16T04:12:39.967Z",
+      "duration_sec": 917,
+      "tracked_duration_sec": 917,
+      "end_reason": "stream_end",
+      "peak_viewers": 8,
+      "peak_viewers_at": "2026-12-16T03:58:37.444Z",
+      "avg_viewers": 4,
+      "total_likes": 0,
+      "total_comments": 23,
+      "unique_commenters": 7,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-16T03:57:22.610Z",
+          "v": 0
+        },
+        {
+          "t": "2026-12-16T03:58:22.616Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-16T03:59:22.619Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-16T04:00:22.622Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-16T04:01:22.623Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-16T04:02:22.626Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-16T04:03:22.636Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-16T04:04:22.643Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-16T04:05:22.654Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-16T04:06:22.657Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-16T04:07:22.659Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-16T04:08:22.669Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-16T04:09:22.671Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-16T04:10:22.681Z",
+          "v": 2
+        },
+        {
+          "t": "2026-12-16T04:11:22.691Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-16T04:12:22.701Z",
+          "v": 1
+        },
+        {
+          "t": "2026-12-16T04:12:39.967Z",
+          "v": 1
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "roiandreas4",
+          "nickname": "Roi Andreas",
+          "count": 8
+        },
+        {
+          "user": "tegakali0",
+          "nickname": "Rendy😎😎",
+          "count": 8
+        },
+        {
+          "user": "dimas.krishnawardhana",
+          "nickname": "dimaskrishnawardh",
+          "count": 2
+        },
+        {
+          "user": "zensantoso93",
+          "nickname": "Zen_Sant93",
+          "count": 2
+        },
+        {
+          "user": "zulfiadinyanyak",
+          "nickname": "Zulfiadi Nyanyak",
+          "count": 1
+        },
+        {
+          "user": "mulyadi.mul49",
+          "nickname": "Mulyadi Mul",
+          "count": 1
+        },
+        {
+          "user": "ryusuf48",
+          "nickname": "R Yusuf",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "4x2",
+          "count": 5
+        },
+        {
+          "word": "my26",
+          "count": 4
+        },
+        {
+          "word": "brp",
+          "count": 3
+        },
+        {
+          "word": "spil",
+          "count": 2
+        },
+        {
+          "word": "4x4",
+          "count": 2
+        },
+        {
+          "word": "putih",
+          "count": 2
+        },
+        {
+          "word": "warna",
+          "count": 1
+        },
+        {
+          "word": "hitam",
+          "count": 1
+        },
+        {
+          "word": "pqjero",
+          "count": 1
+        },
+        {
+          "word": "tipe",
+          "count": 1
+        },
+        {
+          "word": "ingat",
+          "count": 1
+        },
+        {
+          "word": "tahun",
+          "count": 1
+        },
+        {
+          "word": "lalu",
+          "count": 1
+        },
+        {
+          "word": "waktu",
+          "count": 1
+        },
+        {
+          "word": "spk",
+          "count": 1
+        },
+        {
+          "word": "tangguh",
+          "count": 1
+        },
+        {
+          "word": "sekitar",
+          "count": 1
+        },
+        {
+          "word": "semingguan",
+          "count": 1
+        },
+        {
+          "word": "unitnya",
+          "count": 1
+        },
+        {
+          "word": "turun",
+          "count": 1
+        },
+        {
+          "word": "otr",
+          "count": 1
+        },
+        {
+          "word": "skrg",
+          "count": 1
+        },
+        {
+          "word": "inch",
+          "count": 1
+        },
+        {
+          "word": "asiiappp",
+          "count": 1
+        },
+        {
+          "word": "power",
+          "count": 1
+        },
+        {
+          "word": "bag",
+          "count": 1
+        },
+        {
+          "word": "lokasi",
+          "count": 1
+        },
+        {
+          "word": "harga",
+          "count": 1
+        },
+        {
+          "word": "destinator",
+          "count": 1
+        },
+        {
+          "word": "premium",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mitsubishiadise_20261216_105711.xlsx",
+      "release_tag": "live-mitsubishiadise-20261216-105711"
     }
   ]
 }
