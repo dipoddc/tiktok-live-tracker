@@ -1,7 +1,7 @@
 {
   "username": "mitsubishibanyuwangi.888",
   "retention_days": 90,
-  "updated_at": "2026-12-04T02:11:07.756Z",
+  "updated_at": "2026-12-26T01:15:30.496Z",
   "sessions": [
     {
       "id": "mitsubishibanyuwangi.888_20261023_184533",
@@ -17790,6 +17790,216 @@
       ],
       "session_report": "Session_mitsubishibanyuwangi.888_20261204_080723.xlsx",
       "release_tag": "live-mitsubishibanyuwangi.888-20261204-080723"
+    },
+    {
+      "id": "mitsubishibanyuwangi.888_20261226_080100",
+      "username": "mitsubishibanyuwangi.888",
+      "room_id": "7723395074688420609",
+      "title": "Promo Mitsubishi O813",
+      "live_started_at": "2026-12-25T23:58:09.000Z",
+      "tracking_started_at": "2026-12-26T01:01:11.138Z",
+      "ended_at": "2026-12-26T01:15:30.491Z",
+      "duration_sec": 4641,
+      "tracked_duration_sec": 859,
+      "end_reason": "stream_end",
+      "peak_viewers": 11,
+      "peak_viewers_at": "2026-12-26T01:01:20.635Z",
+      "avg_viewers": 5,
+      "total_likes": 0,
+      "total_comments": 8,
+      "unique_commenters": 6,
+      "follows": 0,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-26T01:01:11.139Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-26T01:02:11.144Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-26T01:03:11.147Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-26T01:04:11.151Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-26T01:05:11.153Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-26T01:06:11.155Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-26T01:07:11.157Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-26T01:08:11.161Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-26T01:09:11.164Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-26T01:10:11.164Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-26T01:11:11.166Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-26T01:12:11.168Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-26T01:13:11.172Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-26T01:14:11.173Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-26T01:15:11.173Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-26T01:15:30.491Z",
+          "v": 5
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "ali.sukron55",
+          "nickname": "ali sukron",
+          "count": 2
+        },
+        {
+          "user": "rhmthmn",
+          "nickname": "uncle",
+          "count": 2
+        },
+        {
+          "user": "alifbarera",
+          "nickname": "alif barera",
+          "count": 1
+        },
+        {
+          "user": "bg.aulia5",
+          "nickname": "Bg AULIA",
+          "count": 1
+        },
+        {
+          "user": "jeffry_irwanteam",
+          "nickname": "Jeffry",
+          "count": 1
+        },
+        {
+          "user": "chocoomintt_",
+          "nickname": "selaanisya🍫🍀",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "brpa",
+          "count": 2
+        },
+        {
+          "word": "xpander",
+          "count": 2
+        },
+        {
+          "word": "cicilan",
+          "count": 2
+        },
+        {
+          "word": "tenan",
+          "count": 1
+        },
+        {
+          "word": "gor",
+          "count": 1
+        },
+        {
+          "word": "komen",
+          "count": 1
+        },
+        {
+          "word": "sarapan",
+          "count": 1
+        },
+        {
+          "word": "disek",
+          "count": 1
+        },
+        {
+          "word": "mbk",
+          "count": 1
+        },
+        {
+          "word": "exforce",
+          "count": 1
+        },
+        {
+          "word": "tempat",
+          "count": 1
+        },
+        {
+          "word": "duduknya",
+          "count": 1
+        },
+        {
+          "word": "pajero",
+          "count": 1
+        },
+        {
+          "word": "mba",
+          "count": 1
+        },
+        {
+          "word": "cicilannya",
+          "count": 1
+        },
+        {
+          "word": "xforce",
+          "count": 1
+        },
+        {
+          "word": "segitu",
+          "count": 1
+        },
+        {
+          "word": "wonge",
+          "count": 1
+        },
+        {
+          "word": "iki",
+          "count": 1
+        },
+        {
+          "word": "nandi",
+          "count": 1
+        },
+        {
+          "word": "live",
+          "count": 1
+        },
+        {
+          "word": "tinggal",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mitsubishibanyuwangi.888_20261226_080100.xlsx",
+      "release_tag": "live-mitsubishibanyuwangi.888-20261226-080100"
     }
   ]
 }
