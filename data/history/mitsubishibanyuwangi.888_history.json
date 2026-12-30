@@ -1,7 +1,7 @@
 {
   "username": "mitsubishibanyuwangi.888",
   "retention_days": 90,
-  "updated_at": "2026-12-29T12:39:32.716Z",
+  "updated_at": "2026-12-30T01:44:30.513Z",
   "sessions": [
     {
       "id": "mitsubishibanyuwangi.888_20261023_184533",
@@ -18476,6 +18476,490 @@
       ],
       "session_report": "Session_mitsubishibanyuwangi.888_20261229_184332.xlsx",
       "release_tag": "live-mitsubishibanyuwangi.888-20261229-184332"
+    },
+    {
+      "id": "mitsubishibanyuwangi.888_20261230_074207",
+      "username": "mitsubishibanyuwangi.888",
+      "room_id": "7724881170715904786",
+      "title": "Promo Mitsubishi 0813 53357323",
+      "live_started_at": "2026-12-30T00:05:31.000Z",
+      "tracking_started_at": "2026-12-30T00:42:18.915Z",
+      "ended_at": "2026-12-30T01:44:30.509Z",
+      "duration_sec": 5940,
+      "tracked_duration_sec": 3732,
+      "end_reason": "stream_end",
+      "peak_viewers": 64,
+      "peak_viewers_at": "2026-12-30T00:42:39.436Z",
+      "avg_viewers": 9,
+      "total_likes": 526,
+      "total_comments": 29,
+      "unique_commenters": 16,
+      "follows": 3,
+      "shares": 0,
+      "viewer_timeline": [
+        {
+          "t": "2026-12-30T00:42:18.915Z",
+          "v": 26
+        },
+        {
+          "t": "2026-12-30T00:43:18.920Z",
+          "v": 28
+        },
+        {
+          "t": "2026-12-30T00:44:18.921Z",
+          "v": 19
+        },
+        {
+          "t": "2026-12-30T00:45:18.922Z",
+          "v": 11
+        },
+        {
+          "t": "2026-12-30T00:46:18.925Z",
+          "v": 16
+        },
+        {
+          "t": "2026-12-30T00:47:18.927Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T00:48:18.928Z",
+          "v": 13
+        },
+        {
+          "t": "2026-12-30T00:49:18.928Z",
+          "v": 12
+        },
+        {
+          "t": "2026-12-30T00:50:18.928Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T00:51:18.929Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T00:52:18.929Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T00:53:18.930Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T00:54:18.930Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T00:55:18.930Z",
+          "v": 13
+        },
+        {
+          "t": "2026-12-30T00:56:18.931Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-30T00:57:18.933Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T00:58:18.935Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T00:59:18.936Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:00:18.936Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-30T01:01:18.938Z",
+          "v": 13
+        },
+        {
+          "t": "2026-12-30T01:02:18.938Z",
+          "v": 14
+        },
+        {
+          "t": "2026-12-30T01:03:18.938Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:04:18.939Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:05:18.944Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-30T01:06:18.944Z",
+          "v": 10
+        },
+        {
+          "t": "2026-12-30T01:07:18.946Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:08:18.948Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:09:18.957Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T01:10:18.958Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:11:18.962Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:12:18.968Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T01:13:18.969Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:14:18.975Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:15:18.981Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-30T01:16:18.985Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:17:18.987Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T01:18:18.990Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:19:18.994Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:20:18.994Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:21:18.998Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:22:19.000Z",
+          "v": 9
+        },
+        {
+          "t": "2026-12-30T01:23:19.001Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T01:24:19.002Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:25:19.003Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:26:19.004Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:27:19.006Z",
+          "v": 8
+        },
+        {
+          "t": "2026-12-30T01:28:19.006Z",
+          "v": 5
+        },
+        {
+          "t": "2026-12-30T01:29:19.014Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:30:19.023Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:31:19.027Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:32:19.028Z",
+          "v": 7
+        },
+        {
+          "t": "2026-12-30T01:33:19.037Z",
+          "v": 6
+        },
+        {
+          "t": "2026-12-30T01:34:19.037Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:35:19.045Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-30T01:36:19.053Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-30T01:37:19.053Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-30T01:38:19.059Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:39:19.060Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:40:19.062Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:41:19.068Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:42:19.073Z",
+          "v": 4
+        },
+        {
+          "t": "2026-12-30T01:43:19.079Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-30T01:44:19.083Z",
+          "v": 3
+        },
+        {
+          "t": "2026-12-30T01:44:30.509Z",
+          "v": 3
+        }
+      ],
+      "top_commenters": [
+        {
+          "user": "ardi.jayaa7",
+          "nickname": "Ardi Jayaa",
+          "count": 6
+        },
+        {
+          "user": "hobalhabellllllllllllll",
+          "nickname": "NgatasTos",
+          "count": 4
+        },
+        {
+          "user": "juragan.099",
+          "nickname": "Juragan99",
+          "count": 3
+        },
+        {
+          "user": "29gabriel7",
+          "nickname": "Gabriel & G",
+          "count": 2
+        },
+        {
+          "user": "dealerhino",
+          "nickname": "Dealer Hino Surabaya",
+          "count": 2
+        },
+        {
+          "user": "endofarm.indonesi",
+          "nickname": "Anca18",
+          "count": 2
+        },
+        {
+          "user": "my_little18",
+          "nickname": "khell☝️",
+          "count": 1
+        },
+        {
+          "user": "y_sron",
+          "nickname": "Yusron",
+          "count": 1
+        },
+        {
+          "user": "user976925284",
+          "nickname": "Abdul Aziz",
+          "count": 1
+        },
+        {
+          "user": "skylite10_",
+          "nickname": "skylite",
+          "count": 1
+        },
+        {
+          "user": "agus_salim129",
+          "nickname": "agus salim",
+          "count": 1
+        },
+        {
+          "user": "user96282873179",
+          "nickname": "user96282873179",
+          "count": 1
+        },
+        {
+          "user": "wahyu.amrullah2",
+          "nickname": "WAHYU IMAM AMRULLAH",
+          "count": 1
+        },
+        {
+          "user": "ryan.ars.vian.irs",
+          "nickname": "ryan ars vian irs",
+          "count": 1
+        },
+        {
+          "user": "kanjengdoso_63",
+          "nickname": "kanjengdoso",
+          "count": 1
+        },
+        {
+          "user": "kismawati.kismawa",
+          "nickname": "Kismawati Kismawati",
+          "count": 1
+        }
+      ],
+      "top_keywords": [
+        {
+          "word": "brp",
+          "count": 6
+        },
+        {
+          "word": "xpander",
+          "count": 4
+        },
+        {
+          "word": "angsuran",
+          "count": 4
+        },
+        {
+          "word": "xforce",
+          "count": 3
+        },
+        {
+          "word": "cicilan",
+          "count": 3
+        },
+        {
+          "word": "expander",
+          "count": 3
+        },
+        {
+          "word": "bosss",
+          "count": 2
+        },
+        {
+          "word": "yaaa",
+          "count": 2
+        },
+        {
+          "word": "mbaaak",
+          "count": 2
+        },
+        {
+          "word": "semangat",
+          "count": 2
+        },
+        {
+          "word": "cross",
+          "count": 2
+        },
+        {
+          "word": "destinator",
+          "count": 2
+        },
+        {
+          "word": "pajero",
+          "count": 1
+        },
+        {
+          "word": "dakar",
+          "count": 1
+        },
+        {
+          "word": "iklan",
+          "count": 1
+        },
+        {
+          "word": "dracin",
+          "count": 1
+        },
+        {
+          "word": "sampe",
+          "count": 1
+        },
+        {
+          "word": "sini",
+          "count": 1
+        },
+        {
+          "word": "dakaaaar",
+          "count": 1
+        },
+        {
+          "word": "4x4",
+          "count": 1
+        },
+        {
+          "word": "cas",
+          "count": 1
+        },
+        {
+          "word": "dpx",
+          "count": 1
+        },
+        {
+          "word": "bersih",
+          "count": 1
+        },
+        {
+          "word": "metik",
+          "count": 1
+        },
+        {
+          "word": "cicilanya",
+          "count": 1
+        },
+        {
+          "word": "klo",
+          "count": 1
+        },
+        {
+          "word": "5th",
+          "count": 1
+        },
+        {
+          "word": "terendah",
+          "count": 1
+        },
+        {
+          "word": "manual",
+          "count": 1
+        },
+        {
+          "word": "diskon",
+          "count": 1
+        }
+      ],
+      "session_report": "Session_mitsubishibanyuwangi.888_20261230_074207.xlsx",
+      "release_tag": "live-mitsubishibanyuwangi.888-20261230-074207"
     }
   ]
 }
